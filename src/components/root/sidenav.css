@@ -1,0 +1,9 @@
+.side-nav{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.main-body{
+    display: flex;
+}
