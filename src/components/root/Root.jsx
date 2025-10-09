@@ -1,6 +1,6 @@
 import React from "react";
 import Header from "../header/Header";
-import { Outlet, useNavigate, useNavigation } from "react-router-dom";
+import { Outlet, useNavigation } from "react-router-dom";
 import Footer from "../footer/Footer";
 import { Link } from "react-router-dom";
 import "./sidenav.css";
