@@ -50,6 +50,10 @@ const router = createBrowserRouter([
     path: "app2",
     Component: App,
   },
+  {
+    path:'*',
+    element: <h4>404 Not Found</h4>
+  }
 ]);
 
 createRoot(document.getElementById("root")).render(
